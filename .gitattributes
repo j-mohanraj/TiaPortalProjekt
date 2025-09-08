@@ -1,0 +1,5 @@
+*.s7p binary
+*.json binary
+*.cfs binary
+*.zap binary
+*.xml diff=tiaxml

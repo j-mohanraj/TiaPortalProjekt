@@ -1,0 +1,12 @@
+# TIA Portal project archive files
+*.ap15
+*.ap16
+*.ap17
+*.zap*
+*.tmp
+*.log
+~$*
+
+# Backup and temp folders
+Backup/
+Temp/
